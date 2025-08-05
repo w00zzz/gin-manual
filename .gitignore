@@ -1,0 +1,48 @@
+# Binarios compilados
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+
+# Archivos binarios de prueba
+*.test
+
+# Archivos de cobertura de pruebas
+*.out
+
+# Archivos de dependencias
+vendor/
+
+# Archivos temporales
+*.tmp
+*.bak
+*~
+
+# Archivos específicos de Go
+/app
+
+# Archivos de configuración local
+.env
+.env.local
+
+# Archivos de IDE y editores
+.idea/
+.vscode/*
+!.vscode/settings.json
+!.vscode/tasks.json
+!.vscode/launch.json
+!.vscode/extensions.json
+*.swp
+*.swo
+
+# Archivos de sistema operativo
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Directorios de caché
+.cache/
+tmp/
